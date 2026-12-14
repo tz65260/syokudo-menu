@@ -1,0 +1,41 @@
+<div class="show-container">
+
+  <!-- 左：画像 -->
+  <div class="show-image-area">
+
+    <%= link_to "<", "#", class: "show-arrow left-arrow" %>
+
+    <% if @product.image.attached? %>
+      <%= image_tag @product.image, class: "show-image" %>
+    <% else %>
+      <div class="show-no-image">
+        No Image
+      </div>
+    <% end %>
+
+    <%= link_to ">", "#", class: "show-arrow right-arrow" %>
+
+  </div>
+
+
+  <!-- 右：商品情報 -->
+  <div class="show-info">
+
+    <div class="show-title-price">
+      <h1><%= @product.name %></h1>
+      <p><%= @product.price %>円</p>
+    </div>
+
+    <p class="show-description">
+      <%= @product.description %>
+    </p>
+
+  </div>
+
+</div>
+
+
+<!-- 戻るボタン -->
+<div class="show-back">
+  <%= link_to "戻る", products_path, class: "show-back-btn" %>
+</div>

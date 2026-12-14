@@ -1,0 +1,20 @@
+<table class="menu-table">
+  <thead>
+    <tr>
+      <th class="drag-column"></th>
+      <th>メニュー名</th>
+      <th>価格</th>
+      <th>写真</th>
+      <th>表示</th>
+      <th>編集</th>
+    </tr>
+  </thead>
+
+  <tbody id="products">
+    <%= render @products %>
+  </tbody>
+</table>
+
+<script>
+  window.productsSortPath = "<%= products_sort_path %>";
+</script>

@@ -1,0 +1,38 @@
+<div class="admin-header">
+  <%= link_to root_path do %>
+    <%= image_tag "logo2.png", class: "admin-logo" %>
+  <% end %>
+
+  <h1>管理者</h1>
+
+  <% if admin_signed_in? %>
+    <%= button_to "ログアウト",
+          destroy_admin_session_path,
+          method: :delete,
+          class: "logout-btn" %>
+  <% end %>
+</div>
+
+<table class="menu-table">
+  <thead>
+    <tr>
+      <th class="drag-column"></th>
+      <th>メニュー名</th>
+      <th>価格</th>
+      <th>写真</th>
+      <th>表示</th>
+      <th>編集</th>
+    </tr>
+  </thead>
+
+  <tbody id="products">
+    <%= render @products %>
+  </tbody>
+</table>
+
+<div class="add-product-area">
+  <%= link_to "商品追加", new_product_path, class: "add-product-btn" %>
+</div>
+<script>
+  window.productsSortPath = "<%= products_sort_path %>";
+</script>

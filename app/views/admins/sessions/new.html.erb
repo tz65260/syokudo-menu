@@ -1,0 +1,61 @@
+<div class="admin-login">
+
+  <% if flash[:alert] %>
+    <div class="flash-notice login-error">
+      メールアドレスまたはパスワードが違います
+    </div>
+  <% end %>
+
+  <%= form_for(resource, as: resource_name, url: session_path(resource_name)) do |f| %>
+
+    <div class="field">
+      <p>メールアドレス</p>
+
+      <%= f.email_field :email,
+            autocomplete: "off",
+            autocorrect: "off",
+            autocapitalize: "none",
+            spellcheck: false %>
+    </div>
+
+    <div class="field">
+      <p>パスワード</p>
+
+      <div class="password-input-wrapper">
+
+        <%= f.password_field :password,
+              autocomplete: "current-password",
+              id: "admin_password" %>
+
+        <button type="button"
+                class="password-toggle"
+                onclick="togglePassword()">
+          👁
+        </button>
+
+      </div>
+    </div>
+
+    <div class="actions">
+      <%= f.submit "ログイン" %>
+    </div>
+
+  <% end %>
+
+</div>
+
+
+<script>
+  function togglePassword() {
+    const password = document.getElementById("admin_password");
+    const button = document.querySelector(".password-toggle");
+
+    if (password.type === "password") {
+      password.type = "text";
+      button.textContent = "🙈";
+    } else {
+      password.type = "password";
+      button.textContent = "👁";
+    }
+  }
+</script>

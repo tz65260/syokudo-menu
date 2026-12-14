@@ -1,0 +1,22 @@
+#おしらせ
+<div class="notice-page">
+
+  <h2>お知らせ</h2>
+
+  <% @notices.each do |notice| %>
+    <div class="notice-box">
+      <div class="notice-date">
+        <%= notice.created_at.strftime("%Y/%m/%d") %>
+      </div>
+
+      <div class="notice-title">
+        <%= notice.title %>
+      </div>
+
+      <div class="notice-content">
+        <%= notice.content %>
+      </div>
+    </div>
+  <% end %>
+
+</div>

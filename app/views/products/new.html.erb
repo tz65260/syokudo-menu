@@ -1,0 +1,74 @@
+<div class="admin-header">
+  <%= link_to root_path do %>
+    <%= image_tag "logo2.png", class: "admin-logo" %>
+  <% end %>
+
+  <h1>管理者</h1>
+
+  <% if admin_signed_in? %>
+    <%= button_to "ログアウト",
+          destroy_admin_session_path,
+          method: :delete,
+          class: "logout-btn" %>
+  <% end %>
+</div>
+
+<div class="product-new-container">
+
+  <%= form_with model: @product do |f| %>
+
+    <div class="product-new-form">
+
+      <!-- 左側 -->
+      <div class="product-form-left">
+
+        <div class="new-form-item">
+          <%= f.label :name, "商品名" %>
+          <%= f.text_field :name %>
+        </div>
+
+        <div class="new-form-item">
+          <%= f.label :price, "価格" %>
+          <%= f.number_field :price %>
+        </div>
+
+        <div class="new-form-item">
+          <%= f.label :category, "カテゴリー" %>
+          <%= f.select :category, ["パン", "ごはん", "麺","その他"] %>
+        </div>
+
+        <div class="new-visible">
+          <%= f.radio_button :visible, true %>
+          <%= f.label :visible_true, "表示" %>
+
+          <%= f.radio_button :visible, false %>
+          <%= f.label :visible_false, "非表示" %>
+        </div>
+
+      </div>
+
+      <!-- 右側 -->
+      <div class="product-form-right">
+
+        <div class="new-form-item description-item">
+          <%= f.label :description, "紹介文" %>
+          <%= f.text_area :description %>
+        </div>
+
+        <div class="new-form-item image-item">
+          <%= f.label :image, "商品画像" %>
+          <%= f.file_field :image %>
+        </div>
+
+      </div>
+
+    </div>
+
+    <div class="new-submit">
+    <%= link_to "戻る", products_path, class: "back-button" %>
+      <%= f.submit "登録" %>
+    </div>
+
+  <% end %>
+
+</div>

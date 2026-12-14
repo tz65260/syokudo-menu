@@ -1,0 +1,70 @@
+<div class="category-buttons">
+
+  <%= link_to "パン",
+      menu_path(category: "パン"),
+      class: "category-btn" %>
+
+  <%= link_to "ごはん",
+      menu_path(category: "ごはん"),
+      class: "category-btn" %>
+
+  <%= link_to "麺",
+      menu_path(category: "麺"),
+      class: "category-btn" %>
+
+  <%= link_to "その他", menu_path(category: "その他"), class: "category-btn" %>
+
+</div>
+<div class="search-box">
+
+  <%= form_with url: menu_path,
+                method: :get,
+                local: true do |f| %>
+
+    <%= f.text_field :keyword,
+        placeholder: "検索" %>
+
+    <%= f.submit "検索" %>
+
+  <% end %>
+
+</div>
+
+<div class="products">
+
+  <% @products.each do |product| %>
+
+    <div class="product-card">
+
+      <%= link_to menu_product_path(product),
+      class: "product-link" do %>
+
+        <% if product.image.attached? %>
+
+          <%= image_tag product.image,
+          class: "product-image" %>
+
+        <% else %>
+
+          <div class="no-image">
+            No Image
+          </div>
+
+        <% end %>
+
+        <div class="product-info">
+          <span><%= product.name %></span>
+          <p>
+  <% if product.price.present? %>
+    <%= product.price %>円
+  <% end %>
+</p>
+        </div>
+
+      <% end %>
+
+    </div>
+
+  <% end %>
+
+</div>

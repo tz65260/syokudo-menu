@@ -1,0 +1,2657 @@
+body {
+  margin: 0;
+  font-family: sans-serif;
+}
+
+
+.top-header h1 {
+   color: white;
+  font-size: 100%;
+
+  position: absolute;
+  left: 50%;
+  transform: translateX(-50%);
+
+  margin: 0;
+  top: 20px;
+  font-weight: 1000;
+}
+.top-menu {
+  display: flex;
+  justify-content: center;
+  gap: 70px;
+  margin-top: 160px;
+}
+
+.top-menu a {
+  font-size: 40px;
+  color: #555;
+  text-decoration: none;
+  display: inline-block;
+  margin: 30px;
+}
+
+.top-menu a:hover {
+  color: black;
+}
+ /*ヘッダー*/
+/*header {
+  background: #7eba20ff;
+  height: 150px;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  position: relative;
+}
+
+.header h1 {
+  margin: 0;
+}
+
+.header-links {
+  position: absolute;
+  right: 30px;
+
+  display: flex;
+  gap: 20px;
+}*/
+.header {
+  height: 150px;
+  background: #7eba20;
+
+  display: flex;
+  align-items: center;
+
+  padding: 0 30px;
+}
+
+.logo-link {
+  display: flex;
+  align-items: center;
+}
+
+.logo {
+  width: 100px;
+  height: 100px;
+}
+
+.header-title {
+   color: white;
+  font-size: 100%;
+
+  position: absolute;
+  left: 50%;
+  transform: translateX(-50%);
+  font-weight: 1000;
+
+  margin: 0;
+  top: 20px;
+}
+
+.menu-nav {
+  flex: 1;
+  display: flex;
+  justify-content: flex-end;
+  align-items: center;
+  gap: 20px;
+}
+
+.menu-nav a,
+.menu-nav span {
+  color: white;
+  text-decoration: none;
+  font-size: 24px;
+}
+
+.header-links a {
+  text-decoration: none;
+  color: blue;
+  font-weight: bold;
+}
+.login-link {
+  position: absolute;
+  right: 30px;
+  top: 0;
+  font-size: 20px;
+}
+
+.category-buttons {
+  display: flex;
+  justify-content: center;
+  gap: 40px;
+  margin: 25px 0;
+}
+
+.category-btn {
+  background: white;
+  border: 2px solid black;
+  border-radius: 30px;
+
+  padding: 12px 45px;
+
+  color: black;
+  text-decoration: none;
+
+  box-shadow: 3px 3px 0 black;
+}
+
+.products {
+  width: 95%;
+  margin: 30px auto;
+
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+
+  justify-items: center;
+  gap: 40px;
+}
+
+.product-card {
+  text-align: center;
+}
+
+.product-image {
+  width: 220px;
+  height: 160px;
+  object-fit: cover;
+  border: 1px solid gray;
+  background: white;
+}
+
+.product-info {
+  margin-top: 10px;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 25px;
+
+  font-size: 22px;
+  font-weight: bold;
+}
+.product-image {
+  width: 220px;
+  height: 160px;
+  object-fit: cover;
+}
+/*商品画像サイズ*/
+.show-image {
+  width: 400px;
+  height: 300px;
+  object-fit: cover;
+}
+.show-buttons {
+  margin-top: 30px;
+
+  display: flex;
+  gap: 20px;
+}
+
+.show-buttons a {
+  text-decoration: none;
+
+  padding: 10px 20px;
+
+  background: white;
+  border: 1px solid black;
+
+  color: black;
+}
+.product-link {
+  text-decoration: none;
+  color: black;
+
+  display: block;
+}
+
+.no-image {
+  width: 220px;
+  height: 160px;
+
+  background: white;
+  border: 1px solid gray;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  margin: auto;
+
+  font-size: 20px;
+  color: gray;
+  font-weight: 1000;
+}
+body {
+  margin: 0;
+  background: #e5e5e5;
+}
+
+/* 共通バー */
+
+
+/* 校章 */
+
+.logo {
+  display: block;
+  position: absolute;
+  top: 0;
+  left: 0;
+
+  margin: 0;
+  width: 140px;
+  height: 140px;
+  object-fit: contain;
+}
+
+.logo-link {
+  display: flex;
+  align-items: center;
+}
+
+/* タイトル */
+.header-title {
+  flex: 1;
+  text-align: center;
+
+  color: white;
+
+  font-size: 80px;
+  font-weight: 1000;
+
+  margin: 0;
+}
+
+/* ナビゲーション */
+.menu-nav {
+  flex: 1;
+
+  display: flex;
+
+  justify-content: center;
+  align-items: center;
+
+  gap: 30px;
+}
+
+.menu-nav a {
+  color: white;
+
+  text-decoration: none;
+
+  font-size: 22px;
+  font-weight: 1000;
+}
+
+.menu-nav span {
+  color: white;
+
+  font-size: 22px;
+}
+body {
+  margin: 0;
+  background: #e5e5e5;
+  font-family: sans-serif;
+}
+
+
+.header h1 {
+  color: white;
+  font-size: 80px;
+  margin: 0;
+  font-weight: 600
+}
+
+/* テーブル */
+.menu-table {
+  width: 80%;
+  margin: 50px auto;
+  border-collapse: collapse;
+  background: #efefef;
+}
+
+.menu-table th,
+.menu-table td {
+  border: 1px solid #999;
+  padding: 20px;
+}
+
+.menu-table th {
+  background: #c6d7e7;
+  font-size: 28px;
+  text-align: left;
+}
+
+.menu-table td {
+  font-size: 24px;
+}
+
+/* 画像 */
+.table-image {
+  width: 100px;
+  height: 100px;
+  object-fit: cover;
+}
+
+.no-image-small {
+  width: 100px;
+  height: 100px;
+
+  border: 1px solid gray;
+  background: white;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  color: gray;
+}
+.admin-header {
+  background: #2384bf;
+  height: 150px;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  position: relative;
+}
+/* 管理者logo */
+.admin-logo {
+  display: block;
+  position: absolute;
+  top: 0;
+  left: 0;
+
+  margin: 0;
+  width: 140px;
+  height: 140px;
+  object-fit: contain;
+}
+
+
+.admin-header h1 {
+  color: white;
+  margin: 0;
+}
+
+
+/* 編集ボタン */
+.edit-btn {
+  text-decoration: none;
+
+  padding: 8px 15px;
+
+  border: 1px solid rgb(90, 90, 90);
+  background: white;
+
+  color: black;
+}
+
+/* スイッチ */
+.switch {
+  position: relative;
+  display: inline-block;
+
+  width: 70px;
+  height: 36px;
+}
+
+.switch input {
+  display: none;
+}
+
+.slider {
+  position: absolute;
+  inset: 0;
+
+  background: #ccc;
+  border-radius: 30px;
+
+  cursor: pointer;
+}
+
+.slider:before {
+  content: "";
+
+  position: absolute;
+
+  width: 28px;
+  height: 28px;
+
+  left: 4px;
+  top: 4px;
+
+  background: white;
+  border-radius: 50%;
+
+  transition: .3s;
+}
+
+.switch input:checked + .slider {
+  background: #1f7db5;
+}
+
+.switch input:checked + .slider:before {
+  transform: translateX(34px);
+}
+.user-header {
+  background: #7eba20;
+}
+/*管理者ヘッダー*/
+.admin-header {
+  background:  #2b80b8;
+  height: 150px;
+  position: relative;
+}
+
+.admin-header h1 {
+  color: white;
+  font-size: 80px;
+
+  position: absolute;
+  left: 50%;
+  transform: translateX(-50%);
+
+  margin: 0;
+  top: 20px;
+}
+
+.add-product-area {
+  width: 1000px;
+  margin: 20px auto;
+  text-align: right;
+}
+/*商品追加ボタン*/
+.add-product-btn {
+  display: inline-block;
+
+  background: #2b80b8;
+  color: white;
+
+  padding: 15px 40px;
+
+  border-radius: 10px;
+
+  text-decoration: none;
+  font-size: 20px;
+  font-weight: bold;
+}
+.add-product-area {
+  width: 80%;
+  margin: 20px auto;
+  text-align: right;
+}
+.show-container {
+  display: flex;
+  align-items: center;
+  gap: 80px;
+
+  width: 90%;
+  margin: 50px auto;
+}
+
+.show-info {
+  display: flex;
+  flex-direction: column;
+  gap: 25px;
+}
+
+.show-info h1 {
+  margin: 0;
+  font-size: 50px;
+}
+
+.show-info p {
+  margin: 0;
+  font-size: 32px;
+}
+
+.show-info {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.show-image {
+  width: 400px;
+  height: 300px;
+  object-fit: cover;
+}
+.admin-header{
+  position: relative;
+}
+
+.logout-btn{
+  position: absolute;
+  right: 30px;
+  top: 40px;
+  background: white;
+  color: #2d86bd;
+  border: 2px solid white;
+  padding: 10px 20px;
+  border-radius: 6px;
+  font-size: 20px;
+  cursor: pointer;
+}
+
+.logout-btn:hover{
+  background: #f5f5f5;
+}
+.logout-btn{
+  position:absolute;
+  right:30px;
+  top:40px;
+  background:white;
+  border:none;
+  padding:10px 20px;
+  border-radius:6px;
+  font-size:18px;
+}
+/* ログイン画面 */
+.admin-login {
+  width: 320px;
+  margin: 120px auto;
+}
+
+.admin-login h2 {
+  display: none;
+}
+
+.admin-login .field {
+  margin-bottom: 50px;
+}
+
+.admin-login p {
+  font-size: 20px;
+  font-weight: bold;
+  color: #444;
+  margin-bottom: 12px;
+}
+
+.admin-login input[type="email"],
+.admin-login input[type="password"] {
+  width: 300px;
+  height: 45px;
+  border: 2px solid #666;
+  border-radius: 8px;
+  font-size: 18px;
+  padding: 0 15px;
+  background: white;
+}
+
+.admin-login .actions {
+  text-align: center;
+  margin-top: 60px;
+}
+
+.admin-login input[type="submit"] {
+  width: 170px;
+  height: 55px;
+  background: #2d89c7;
+  color: white;
+  font-size: 20px;
+  font-weight: bold;
+  border: 2px solid #222;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.admin-login input[type="submit"]:hover {
+  background: #1f6fa5;
+}
+.header-title {
+  color: white;
+  font-size: 80px;
+  font-weight: normal;
+  margin: 0;
+}
+/* ==========================
+   商品登録画面 完全調整
+========================== */
+
+.product-new-container {
+  width: 660px;
+  margin: 108px auto 0;
+}
+
+/* 左右レイアウト */
+.product-new-form {
+  display: grid;
+  grid-template-columns: 240px 240px;
+  column-gap: 120px;
+}
+
+/* ラベル */
+.new-form-item label {
+  display: block;
+  margin-bottom: 8px;
+
+  color: #666;
+  font-size: 20px;
+  font-weight: bold;
+}
+
+/* 商品名・価格 */
+.new-form-item input[type="text"],
+.new-form-item input[type="number"] {
+  width: 240px;
+  height: 38px;
+
+  padding: 5px 8px;
+  box-sizing: border-box;
+
+  font-size: 18px;
+
+  background: white;
+  border: 1px solid #777;
+  border-radius: 6px;
+}
+
+/* カテゴリー */
+.new-form-item select {
+  width: 240px;
+  height: 38px;
+
+  padding: 3px 8px;
+
+  font-size: 18px;
+
+  background: white;
+  border: 1px solid #777;
+  border-radius: 6px;
+}
+
+/* 紹介文 */
+.description-item textarea {
+  width: 240px;
+  height: 70px;
+
+  padding: 8px;
+  box-sizing: border-box;
+
+  font-size: 30px;
+
+  background: white;
+  border: 1px solid #777;
+  border-radius: 14px;
+
+  resize: none;
+}
+
+/* 商品画像 */
+.image-item input[type="file"] {
+  width: 240px;
+  font-size: 18px;
+}
+
+/* 表示・非表示 */
+.new-visible {
+  margin-top: 15px;
+
+  color: #666;
+  font-size: 20px;
+  font-weight: bold;
+}
+
+.new-visible label {
+  font-size: 20px;
+  font-weight: bold;
+  margin-right: 12px;
+}
+
+/* 登録ボタン */
+.new-submit {
+  text-align: right;
+  margin-top: 60px;
+}
+
+.new-submit input[type="submit"] {
+  width: 145px;
+  height: 48px;
+
+  background: #2b80b8;
+  color: white;
+
+  border: 2px solid #222;
+  border-radius: 8px;
+
+  font-size: 20px;
+  font-weight: bold;
+
+  cursor: pointer;
+}
+
+.new-submit input[type="submit"]:hover {
+  background: #1f6fa5;
+}
+/* =========================
+   商品登録・編集 共通
+========================= */
+
+.product-form {
+  width: 900px;
+  margin: 70px auto;
+}
+
+.product-form h2 {
+  font-size: 36px;
+  margin-bottom: 50px;
+  font-weight: bold;
+}
+
+.form-columns {
+  display: flex;
+  justify-content: space-between;
+  gap: 100px;
+}
+
+.form-left,
+.form-right {
+  width: 400px;
+}
+
+.form-group {
+  margin-bottom: 18px;
+}
+
+.form-group label {
+  display: block;
+  font-size: 20px;
+  font-weight: bold;
+  color: #555;
+  margin-bottom: 8px;
+}
+
+.form-group input[type="text"],
+.form-group input[type="number"],
+.form-group select {
+  width: 240px;
+  height: 40px;
+
+  box-sizing: border-box;
+
+  border: 1px solid #777;
+  border-radius: 6px;
+
+  background: white;
+
+  font-size: 18px;
+  padding: 5px 10px;
+}
+
+.form-group textarea {
+  width: 240px;
+  height: 100px;
+
+  box-sizing: border-box;
+
+  border: 1px solid #777;
+  border-radius: 15px;
+
+  background: white;
+
+  font-size: 18px;
+  padding: 10px;
+  resize: none;
+}
+
+.form-group input[type="file"] {
+  font-size: 18px;
+}
+
+.visibility-group {
+  margin-top: 30px;
+
+  font-size: 20px;
+  font-weight: bold;
+  color: #555;
+}
+
+.visibility-group input {
+  margin-left: 0;
+}
+
+.visibility-group label {
+  margin-right: 15px;
+}
+
+.form-submit {
+  text-align: right;
+  margin-top: 50px;
+}
+
+.submit-btn {
+  width: 145px;
+  height: 55px;
+
+  background: #2b80b8;
+  color: white;
+
+  border: 2px solid #222;
+  border-radius: 8px;
+
+  font-size: 20px;
+  font-weight: bold;
+
+  cursor: pointer;
+}
+
+.submit-btn:hover {
+  background: #236d9c;
+}
+.back-btn {
+  display: inline-block;
+
+  width: 145px;
+  height: 55px;
+  line-height: 55px;
+
+  box-sizing: border-box;
+
+  background: white;
+  color: #333;
+
+  border: 2px solid #777;
+  border-radius: 8px;
+
+  text-align: center;
+  text-decoration: none;
+
+  font-size: 20px;
+  font-weight: bold;
+
+  margin-right: 15px;
+}
+
+.back-btn:hover {
+  background: #eeeeee;
+}
+.form-submit {
+  display: flex;
+  justify-content: flex-end;
+  align-items: center;
+  gap: 15px;
+  margin-top: 50px;
+}
+
+.back-btn {
+  display: inline-flex;
+  justify-content: center;
+  align-items: center;
+
+  width: 145px;
+  height: 55px;
+  box-sizing: border-box;
+
+  background: white;
+  color: #333;
+
+  border: 2px solid #777;
+  border-radius: 8px;
+
+  text-decoration: none;
+  font-size: 20px;
+  font-weight: bold;
+}
+
+.submit-btn {
+  width: 145px;
+  height: 55px;
+
+  background: #2b80b8;
+  color: white;
+
+  border: 2px solid #222;
+  border-radius: 8px;
+
+  font-size: 20px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.delete-btn {
+  width: 145px;
+  height: 55px;
+
+  background: #d9534f;
+  color: white;
+
+  border: 2px solid #222;
+  border-radius: 8px;
+
+  font-size: 20px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.delete-btn:hover {
+  background: #c9302c;
+}
+
+
+/* 通常通知：黄色のまま */
+.flash-notice {
+  position: fixed;
+  top: 20px;
+  left: 50%;
+  transform: translateX(-50%);
+
+  width: 480px;
+  max-width: calc(100% - 32px);
+  padding: 25px 20px;
+  box-sizing: border-box;
+
+  background: #eeeeee;
+  border: 3px solid #f5a900;
+  border-radius: 18px;
+
+  color: #f5a900;
+  font-size: 24px;
+  font-weight: bold;
+  text-align: center;
+  z-index: 9999;
+
+  animation:
+    flash-in 0.4s ease-out,
+    flash-out 0.5s ease-in 2.5s forwards;
+}
+
+/* 削除通知：これまで通り赤色 */
+.delete-notice {
+  color: #d9534f;
+  border-color: #d9534f;
+}
+
+/* エラー通知だけ赤色 */
+.flash-error {
+  background: #ffe5e5;
+  border-color: #d9534f;
+  color: #d9534f;
+}
+
+/* 内側のエラー枠を消す */
+#error_explanation {
+  border: none;
+  outline: none;
+  box-shadow: none;
+}
+
+.delete-notice {
+  color: #d9534f;
+  border-color: #d9534f;
+}
+
+
+/* ピコンッと登場 */
+@keyframes flash-in {
+  0% {
+    opacity: 0;
+    transform: translate(-50%, -30px) scale(0.9);
+  }
+
+  60% {
+    opacity: 1;
+    transform: translate(-50%, 5px) scale(1.05);
+  }
+
+  100% {
+    opacity: 1;
+    transform: translate(-50%, 0) scale(1);
+  }
+}
+
+/* 数秒後に消える */
+@keyframes flash-out {
+  from {
+    opacity: 1;
+    transform: translate(-50%, 0);
+  }
+
+  to {
+    opacity: 0;
+    transform: translate(-50%, -20px);
+  }
+}
+.delete-notice {
+  color: #d9534f;
+  border-color: #d9534f;
+}
+.category-btn {
+  display: inline-flex;
+  justify-content: center;
+  align-items: center;
+
+  width: 120px;
+  height: 50px;
+
+  box-sizing: border-box;
+
+  background: white;
+  border: 2px solid black;
+  border-radius: 25px;
+
+  color: black;
+  text-decoration: none;
+  font-size: 18px;
+}
+.category-btn {
+  background: white;
+  border: 2px solid black;
+  border-radius: 30px;
+  padding: 12px 45px;
+  color: black;
+  text-decoration: none;
+  box-shadow: 3px 3px 0 black;
+
+  white-space: nowrap;
+}
+.password-input-wrapper {
+  position: relative;
+  width: 310px;
+}
+
+.password-input-wrapper input {
+  width: 100%;
+  box-sizing: border-box;
+  padding-right: 50px;
+}
+
+.password-toggle {
+  position: absolute;
+  right: 10px;
+  top: 50%;
+  transform: translateY(-50%);
+
+  border: none;
+  background: transparent;
+
+  font-size: 22px;
+  cursor: pointer;
+
+  padding: 5px;
+}
+.login-error {
+  width: 310px;
+  margin: 0 auto 20px;
+  padding: 12px 15px;
+
+  box-sizing: border-box;
+
+  background: #ffe5e5;
+  border: 2px solid #d9534f;
+  border-radius: 8px;
+
+  color: #d9534f;
+  font-size: 16px;
+  font-weight: bold;
+  text-align: center;
+}
+.top-menu {
+  display: flex;
+  justify-content: center;
+  gap: 70px;
+  margin-top: 160px;
+}
+
+/* ボタン */
+.menu-button {
+  position: relative;
+  width: 280px;
+  height: 260px;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  border: 1px solid #555;
+  border-radius: 35px;
+
+  text-decoration: none;
+  font-size: 32px;
+  font-weight: bold;
+
+  color: #555;
+  
+  /* 背景を別レイヤーにする */
+  background: transparent;
+
+  transition: 0.25s;
+}
+
+/* ボタンの緑・白い背景 */
+.menu-button::before {
+  content: "";
+  position: absolute;
+
+  inset: 0;
+
+  border-radius: 35px;
+  background-color: #eeeeee;
+
+  z-index: 2;
+
+  transition: 0.25s;
+}
+
+/* カーソルを乗せたら緑 */
+.menu-button:hover::before {
+  background-color: #7cbe18;
+}
+
+/* 文字 */
+.menu-button span {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+
+  z-index: 3;
+
+  color: #555;
+  white-space: nowrap;
+}
+
+.menu-button:hover span {
+  color: #f5f5f5;
+}
+
+/* 猫 */
+.button-cat {
+  position: absolute;
+
+  width: 170px;
+
+  left: 50%;
+  bottom: 100%;
+
+  transform: translateX(-50%) translateY(80px);
+
+  opacity: 0;
+
+  z-index: 1;
+
+  transition: 0.35s ease;
+
+  pointer-events: none;
+}
+
+/* マウスを乗せたら猫がひょこっ */
+.menu-button:hover .button-cat {
+  opacity: 1;
+  transform: translateX(-50%) translateY(45px);
+}
+/* スマホ対応 */
+@media screen and (max-width: 600px) {
+
+  /* タイトル */
+  .top-header h1 {
+    font-size: 100%;
+    top: 25px;
+  }
+
+  /* メニュー・管理者を縦並び */
+  .top-menu {
+    flex-direction: column;
+    align-items: center;
+    gap: 30px;
+    margin-top: 120px;
+  }
+
+  /* ボタン */
+  .menu-button {
+    width: 220px;
+    height: 140px;
+  }
+
+  /* 文字 */
+  .menu-button span {
+    font-size: 28px;
+  }
+
+  /* 猫 */
+  .button-cat {
+    width: 140px;
+  }
+}
+html,
+body {
+  margin: 0;
+  padding: 0;
+  width: 100%;
+}
+
+* {
+  box-sizing: border-box;
+}
+body {
+  margin: 0;
+}
+
+.top-page {
+  min-height: calc(100vh - 150px);
+
+  display: flow-root;
+
+  background-image: url("top.jpg");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-attachment: fixed;
+}
+.top-header {
+  background: transparent;
+}
+.new-submit {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 30px;
+  margin-top: 50px;
+}
+
+/* 戻るボタン */
+.back-button {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  width: 135px;
+  height: 52px;
+  box-sizing: border-box;
+
+  background-color: white;
+  color: #333;
+
+  border: 2px solid #888;
+  border-radius: 7px;
+
+  text-decoration: none;
+  font-size: 20px;
+  font-weight: bold;
+}
+
+/* マウスを乗せたとき */
+.back-button:hover {
+  background-color: #f0f0f0;
+}
+
+/* 登録ボタン */
+.new-register-button {
+  width: 135px;
+  height: 52px;
+
+  background-color: #2585b9;
+  color: white;
+
+  border: 2px solid #222;
+  border-radius: 7px;
+
+  font-size: 20px;
+  font-weight: bold;
+
+  cursor: pointer;
+}
+
+/* マウスを乗せたとき */
+.new-register-button:hover {
+  opacity: 0.85;
+}
+/* ==========================
+   商品詳細画面
+========================== */
+
+.show-container {
+  width: 90%;
+  margin: 90px auto 0;
+
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+  gap: 50px;
+}
+
+
+.show-image-area {
+  width: 500px;
+  height: 300px;
+
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+}
+
+/* 商品画像 */
+.show-image {
+  width: 600px;
+  height: 600px;
+  object-fit: contain;
+}
+
+/* 商品情報 */
+.show-info {
+  width: 500px;
+  margin-left: 80px;
+}
+
+/* 商品名＋価格 */
+.show-title-price {
+  display: flex;
+  align-items: center;
+  gap: 35px;
+}
+
+.show-title-price h1 {
+  margin: 0;
+
+  font-size: 45px;
+  color: #555;
+}
+
+.show-title-price p {
+  margin: 0;
+
+  font-size: 30px;
+  color: #555;
+}
+
+
+/* 紹介文 */
+.show-description {
+  margin-top: 30px;
+
+  font-size: 26px;
+  color: #555;
+}
+
+
+/* 戻るボタン */
+.show-back {
+  width: 90%;
+  margin: 70px auto 0;
+
+  display: flex;
+  justify-content: flex-end;
+}
+
+.show-back-btn {
+  display: flex;
+
+  width: 120px;
+  height: 60px;
+
+  justify-content: center;
+  align-items: center;
+
+  background: #7cbe18;
+  color: white;
+
+  border-radius: 10px;
+
+  text-decoration: none;
+
+  font-size: 22px;
+  font-weight: bold;
+}
+
+.show-back-btn:hover {
+  background: #68a914;
+}
+html,
+body {
+  margin: 0;
+  padding: 0;
+}
+* {
+  box-sizing: border-box;
+}
+.show-image-area {
+  width: 600px;
+  height: 400px;
+
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+}
+.flash-notice {
+  display: block;
+  visibility: visible;
+  opacity: 1;
+}
+
+.flash-error {
+  background: #ffe5e5;
+  border-color: #d9534f;
+  color: #d9534f;
+}
+.delete-notice {
+  color: #d9534f;
+  border-color: #d9534f;
+}
+
+/* 管理者ヘッダーのボタン配置 */
+.admin-header {
+  position: relative;
+}
+
+.admin-header-buttons {
+  position: absolute;
+  right: 30px;
+  top: 50%;
+  transform: translateY(-50%);
+
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+/* 商品追加ボタン */
+.add-menu-btn {
+  display: inline-block;
+  position: static;
+
+  padding: 10px 20px;
+  background: white;
+  color: #2d86bd;
+
+  border: 2px solid white;
+  border-radius: 6px;
+
+  font-size: 18px;
+  text-decoration: none;
+  white-space: nowrap;
+}
+
+/* ログアウトボタン */
+.admin-header-buttons .logout-btn {
+  position: static;
+  margin: 0;
+
+  padding: 10px 20px;
+  background: white;
+  color: #2d86bd;
+
+  border: 2px solid white;
+  border-radius: 6px;
+
+  font-size: 18px;
+  white-space: nowrap;
+  cursor: pointer;
+}
+
+.add-menu-btn:hover,
+.admin-header-buttons .logout-btn:hover {
+  background: #f5f5f5;
+}
+.admin-header {
+  position: relative;
+}
+
+.admin-header-buttons {
+  position: absolute;
+  right: 30px;
+  top: 50%;
+  transform: translateY(-50%);
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.add-menu-btn {
+  display: inline-block;
+  position: static;
+  padding: 10px 20px;
+  background: white;
+  color: #2d86bd;
+  border: 2px solid white;
+  border-radius: 6px;
+  font-size: 18px;
+  text-decoration: none;
+  white-space: nowrap;
+}
+
+.admin-header-buttons form {
+  margin: 0;
+}
+
+.admin-header-buttons .logout-btn {
+  position: static;
+  margin: 0;
+  padding: 10px 20px;
+  background: white;
+  color: #2d86bd;
+  border: 2px solid white;
+  border-radius: 6px;
+  font-size: 18px;
+  white-space: nowrap;
+  cursor: pointer;
+}
+
+.add-menu-btn:hover,
+.admin-header-buttons .logout-btn:hover {
+  background: #f5f5f5;
+}
+/* ログイン失敗などのエラー通知 */
+.flash-alert {
+  position: fixed;
+  top: 20px;
+  left: 50%;
+  transform: translateX(-50%);
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+
+  width: 530px;
+  max-width: 94%;
+  min-height: 86px;
+  padding: 15px 20px;
+  box-sizing: border-box;
+
+  color: #d90000;
+  background: #ffe8e8;
+  border: 2px solid #e00000;
+  border-radius: 15px;
+
+  font-size: 22px;
+  font-weight: bold;
+  text-align: center;
+  z-index: 9999;
+}
+
+.flash-alert-icon {
+  flex-shrink: 0;
+  font-size: 24px;
+}
+
+/* スマートフォン対応 */
+@media (max-width: 600px) {
+  .flash-alert {
+    max-width: 94%;
+    padding: 10px 12px;
+    font-size: 15px;
+  }
+}
+.alert.alert-danger {
+  white-space: nowrap;
+  width: max-content;
+  max-width: 94%;
+  box-sizing: border-box;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+/* 全体の基本設定 */
+* {
+  box-sizing: border-box;
+}
+
+html {
+  width: 100%;
+}
+
+body {
+  margin: 0;
+  width: 100%;
+  font-family: sans-serif;
+  overflow-wrap: break-word;
+}
+
+/* ヘッダー */
+.header {
+  width: 100%;
+  min-height: 120px;
+  background-color: #80bd19;
+  color: white;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 12px 20px;
+  position: relative;
+}
+
+.header h1 {
+  margin: 0;
+  font-size: clamp(28px, 4vw, 64px);
+  text-align: center;
+}
+
+.header img {
+  max-width: 100%;
+  height: auto;
+}
+
+/* カテゴリーボタン */
+.category-buttons {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 16px;
+  padding: 20px 12px;
+}
+
+.category-buttons a,
+.category-buttons button {
+  min-width: 110px;
+  min-height: 48px;
+  padding: 10px 20px;
+  border: 2px solid black;
+  border-radius: 30px;
+  background: white;
+  color: black;
+  font-size: 16px;
+  text-align: center;
+}
+
+/* 検索欄 */
+.search-form {
+  display: flex;
+  gap: 8px;
+  width: 100%;
+  padding: 12px;
+}
+
+.search-form input[type="text"],
+.search-form input[type="search"] {
+  flex: 1;
+  min-width: 0;
+  width: 100%;
+}
+
+.search-form input[type="submit"],
+.search-form button {
+  flex-shrink: 0;
+}
+
+/* メニュー一覧 */
+.menu-list {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 32px 24px;
+  padding: 24px;
+}
+
+/* 各メニュー */
+.menu-item {
+  min-width: 0;
+  text-align: center;
+}
+
+.menu-item img {
+  display: block;
+  width: 100%;
+  max-width: 280px;
+  aspect-ratio: 4 / 3;
+  object-fit: cover;
+  margin: 0 auto 16px;
+}
+
+.menu-item h2 {
+  font-size: 18px;
+  line-height: 1.5;
+  overflow-wrap: anywhere;
+}
+
+/* タブレット */
+@media (max-width: 900px) {
+  .menu-list {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 24px 16px;
+    padding: 16px;
+  }
+}
+
+/* スマホ */
+@media (max-width: 480px) {
+  .header {
+    min-height: 90px;
+    padding: 12px;
+  }
+
+  .header h1 {
+    font-size: 100%;
+  }
+
+  .category-buttons {
+    gap: 10px;
+    padding: 16px 8px;
+  }
+
+  .category-buttons a,
+  .category-buttons button {
+    min-width: 0;
+    flex: 1 1 calc(50% - 10px);
+    padding: 10px 8px;
+    font-size: 15px;
+  }
+
+  .menu-list {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 24px 12px;
+    padding: 12px;
+  }
+
+  .menu-item img {
+    width: 100%;
+    aspect-ratio: 4 / 3;
+  }
+
+  .menu-item h2 {
+    font-size: 14px;
+  }
+}
+
+/* =====================================
+   松工食堂：スマホ対応
+   既存CSSの一番最後に追加
+===================================== */
+
+/* 横幅のはみ出しを防止 */
+html,
+body {
+  width: 100%;
+  max-width: 100%;
+  margin: 0;
+}
+
+body {
+  overflow-x: hidden;
+}
+
+img {
+  max-width: 100%;
+}
+
+/* メニュー画面のヘッダー */
+.header {
+  width: 100%;
+  height: 150px;
+  min-height: 0;
+  padding: 10px 16px;
+  position: relative;
+}
+
+.header-title {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  margin: 0;
+  width: calc(100% - 180px);
+  text-align: center;
+  font-size: clamp(32px, 5vw, 64px);
+  line-height: 1.2;
+  white-space: nowrap;
+}
+
+.logo {
+  width: 110px;
+  height: 110px;
+  object-fit: contain;
+}
+
+/* カテゴリーボタン */
+.category-buttons {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 20px;
+  margin: 25px 12px;
+}
+
+.category-btn {
+  display: inline-flex;
+  justify-content: center;
+  align-items: center;
+  width: 120px;
+  min-height: 50px;
+  padding: 10px 12px;
+  box-sizing: border-box;
+  white-space: nowrap;
+  font-size: 18px;
+}
+
+/* メニュー一覧：PCでは4列 */
+.products {
+  width: 95%;
+  max-width: 1600px;
+  margin: 30px auto;
+  padding: 0 12px;
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  justify-items: center;
+  gap: 40px 24px;
+}
+
+.product-card {
+  width: 100%;
+  min-width: 0;
+  text-align: center;
+}
+
+.product-image {
+  display: block;
+  width: 100%;
+  max-width: 280px;
+  height: auto;
+  aspect-ratio: 4 / 3;
+  object-fit: cover;
+  margin: 0 auto;
+}
+
+.no-image {
+  width: 100%;
+  max-width: 280px;
+  aspect-ratio: 4 / 3;
+  height: auto;
+}
+
+/* 商品名と価格 */
+.product-info {
+  display: flex;
+  justify-content: center;
+  align-items: baseline;
+  flex-wrap: wrap;
+  gap: 8px 16px;
+  margin-top: 14px;
+  font-size: 20px;
+  line-height: 1.5;
+  overflow-wrap: anywhere;
+}
+
+/* 商品詳細画像も画面幅に合わせる */
+.show-image {
+  max-width: 100%;
+  height: auto;
+  object-fit: contain;
+}
+
+/* タブレット */
+@media screen and (max-width: 900px) {
+  .products {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 32px 20px;
+  }
+
+  .product-info {
+    font-size: 17px;
+  }
+
+  .category-buttons {
+    gap: 16px;
+  }
+}
+
+/* スマートフォン */
+@media screen and (max-width: 600px) {
+  .header {
+    height: 90px;
+    padding: 8px;
+  }
+
+  .logo {
+    width: 55px;
+    height: 55px;
+    position: static;
+    object-fit: contain;
+  }
+
+  .header-title {
+    width: calc(100% - 80px);
+    left: calc(50% + 20px);
+    font-size: clamp(24px, 7vw, 32px);
+  }
+
+  .category-buttons {
+    gap: 12px;
+    margin: 18px 10px;
+  }
+
+  .category-btn {
+    width: calc(50% - 12px);
+    min-height: 46px;
+    padding: 8px 4px;
+    font-size: 15px;
+  }
+
+  .products {
+    width: 100%;
+    padding: 0 12px;
+    margin: 20px auto;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 28px 12px;
+  }
+
+  .product-card {
+    width: 100%;
+  }
+
+  .product-image {
+    width: 100%;
+    aspect-ratio: 4 / 3;
+    height: auto;
+  }
+
+  .product-info {
+    gap: 4px 8px;
+    margin-top: 10px;
+    font-size: 14px;
+  }
+
+  .show-container {
+    width: calc(100% - 24px);
+    margin: 24px auto;
+    flex-direction: column;
+    align-items: stretch;
+    gap: 20px;
+  }
+
+  .show-image-area {
+    width: 100%;
+    height: auto;
+    justify-content: center;
+  }
+
+  .show-container .show-image {
+    width: 100%;
+    max-width: 100%;
+    height: auto;
+  }
+
+  .show-info {
+    width: 100%;
+    margin-left: 0;
+  }
+
+  .show-title-price {
+    flex-wrap: wrap;
+    gap: 10px;
+  }
+
+  .show-title-price h1 {
+    font-size: 24px;
+  }
+
+  .show-title-price p,
+  .show-description {
+    font-size: 30px;
+  }
+
+  .show-back {
+    width: calc(100% - 24px);
+    margin: 30px auto;
+  }
+}
+
+/* =====================================
+   管理者画面：ヘッダーのみスマホ対応
+===================================== */
+
+@media screen and (max-width: 600px) {
+  /* 管理者ヘッダー */
+  .admin-header {
+    height: auto;
+    min-height: 100px;
+    padding: 16px 12px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 12px;
+  }
+
+  /* 管理者ヘッダーのタイトル */
+  .admin-header h1 {
+    position: static;
+    transform: none;
+    width: 100%;
+    margin: 0;
+    text-align: center;
+    font-size: 28px;
+    line-height: 1.3;
+  }
+
+  /* 管理者ロゴ */
+  .admin-logo {
+    width: 55px;
+    height: 55px;
+    position: static;
+    object-fit: contain;
+  }
+
+  /* 商品追加・ログアウトボタン */
+  .admin-header-buttons {
+    position: static;
+    transform: none;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 8px;
+    width: 100%;
+  }
+
+  .add-menu-btn,
+  .admin-header-buttons .logout-btn {
+    position: static;
+    margin: 0;
+    padding: 9px 12px;
+    font-size: 14px;
+    white-space: nowrap;
+  }
+}
+
+/* =========================================
+   管理者画面：中身のスマホ対応
+   application.css の一番最後に追加
+========================================= */
+
+/* 固定幅による横はみ出しを防ぐ */
+@media screen and (max-width: 600px) {
+
+  /* 管理者画面の商品追加エリア */
+  .add-product-area {
+    width: calc(100% - 24px);
+    margin: 20px auto;
+    text-align: right;
+  }
+
+  .add-product-btn {
+    max-width: 100%;
+    padding: 12px 18px;
+    font-size: 16px;
+  }
+
+  /* 商品一覧テーブル */
+  .menu-table {
+    display: block;
+    width: calc(100% - 20px);
+    max-width: 100%;
+    margin: 24px auto;
+    overflow-x: auto;
+    -webkit-overflow-scrolling: touch;
+  }
+
+  .menu-table th,
+  .menu-table td {
+    padding: 10px;
+    font-size: 14px;
+    white-space: nowrap;
+  }
+
+  .table-image,
+  .no-image-small {
+    width: 65px;
+    height: 65px;
+  }
+
+  /* 商品登録画面 */
+  .product-new-container {
+    width: auto;
+    max-width: 100%;
+    margin: 30px 16px;
+  }
+
+  .product-new-form {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 20px;
+  }
+
+  .new-form-item {
+    min-width: 0;
+    width: 100%;
+  }
+
+  .new-form-item input[type="text"],
+  .new-form-item input[type="number"],
+  .new-form-item select,
+  .description-item textarea,
+  .image-item input[type="file"] {
+    width: 100%;
+    max-width: 100%;
+    box-sizing: border-box;
+  }
+
+  .new-form-item label,
+  .new-visible {
+    font-size: 16px;
+  }
+
+  .new-submit {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin-top: 30px;
+  }
+
+  /* 商品登録・編集フォーム */
+  .product-form {
+    width: auto;
+    max-width: 100%;
+    margin: 30px 16px;
+  }
+
+  .product-form h2 {
+    font-size: 25px;
+    margin-bottom: 28px;
+  }
+
+  .form-columns {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+  }
+
+  .form-left,
+  .form-right {
+    width: 100%;
+    min-width: 0;
+  }
+
+  .form-group {
+    width: 100%;
+    margin-bottom: 18px;
+  }
+
+  .form-group label {
+    font-size: 16px;
+  }
+
+  .form-group input[type="text"],
+  .form-group input[type="number"],
+  .form-group select,
+  .form-group textarea,
+  .form-group input[type="file"] {
+    width: 100%;
+    max-width: 100%;
+    box-sizing: border-box;
+    font-size: 16px;
+  }
+
+  .form-group textarea {
+    resize: vertical;
+  }
+
+  .visibility-group {
+    font-size: 16px;
+  }
+
+  .visibility-group label {
+    margin-right: 10px;
+  }
+
+  /* 戻る・登録・削除ボタン */
+  .form-submit {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-top: 30px;
+  }
+
+  .back-btn,
+  .submit-btn,
+  .delete-btn {
+    width: auto;
+    min-width: 100px;
+    max-width: 100%;
+    height: 48px;
+    margin: 0;
+    padding: 8px 14px;
+    font-size: 15px;
+    box-sizing: border-box;
+  }
+
+  .back-btn {
+    line-height: normal;
+  }
+
+  /* 管理者ログイン画面 */
+  .admin-login {
+    width: auto;
+    max-width: 100%;
+    margin: 40px 20px;
+  }
+
+  .admin-login .field {
+    margin-bottom: 28px;
+  }
+
+  .admin-login input[type="email"],
+  .admin-login input[type="password"] {
+    width: 100%;
+    max-width: 100%;
+    box-sizing: border-box;
+    font-size: 16px;
+  }
+
+  .password-input-wrapper,
+  .login-error {
+    width: 100%;
+    max-width: 100%;
+    box-sizing: border-box;
+  }
+
+  .admin-login .actions {
+    margin-top: 35px;
+  }
+
+  .admin-login input[type="submit"] {
+    max-width: 100%;
+  }
+
+  /* 商品詳細などの画像が画面からはみ出さないようにする */
+  .show-image-area {
+    max-width: 100%;
+  }
+
+  .show-image {
+    max-width: 100%;
+    height: auto;
+  }
+
+  /* 長い文字による横はみ出しを防ぐ */
+  .admin-header,
+  .product-new-container,
+  .product-form {
+    overflow-wrap: anywhere;
+  }
+}
+
+/* 管理者の商品一覧：スマホ幅に収める */
+@media screen and (max-width: 600px) {
+  .menu-table {
+    display: table;
+    table-layout: fixed;
+    width: calc(100% - 16px);
+    margin: 16px 8px;
+    border-collapse: collapse;
+    overflow: visible;
+  }
+
+  .menu-table th,
+  .menu-table td {
+    padding: 6px 3px;
+    font-size: 12px;
+    white-space: normal;
+    overflow-wrap: anywhere;
+  }
+
+  /* 列ごとの幅 */
+  .menu-table th:nth-child(1),
+  .menu-table td:nth-child(1) {
+    width: 7%;
+  }
+
+  .menu-table th:nth-child(2),
+  .menu-table td:nth-child(2) {
+    width: 32%;
+  }
+
+  .menu-table th:nth-child(3),
+  .menu-table td:nth-child(3) {
+    width: 12%;
+  }
+
+  .menu-table th:nth-child(4),
+  .menu-table td:nth-child(4) {
+    width: 12%;
+  }
+
+  .menu-table th:nth-child(5),
+  .menu-table td:nth-child(5) {
+    width: 12%;
+  }
+
+  .menu-table th:nth-child(6),
+  .menu-table td:nth-child(6) {
+    width: 12%;
+  }
+
+  .menu-table th:nth-child(7),
+  .menu-table td:nth-child(7) {
+    width: 13%;
+  }
+
+  .menu-table img,
+  .menu-table .table-image,
+  .menu-table .no-image-small {
+    width: 100%;
+    max-width: 40px;
+    height: 48px;
+    object-fit: cover;
+  }
+
+  .menu-table button,
+  .menu-table input[type="submit"],
+  .menu-table a {
+    max-width: 100%;
+    font-size: 11px;
+    padding: 4px;
+    overflow-wrap: anywhere;
+  }
+
+  .menu-table .switch {
+    transform: scale(0.7);
+    transform-origin: left center;
+  }
+}
+
+/* ==========================================
+   管理者画面：スマホ・タブレット・PC対応
+========================================== */
+
+/* すべての画面で共通 */
+.admin-header,
+.admin-header * ,
+.menu-table,
+.menu-table * ,
+.product-form,
+.product-new-container {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  max-width: 100%;
+}
+
+body {
+  overflow-x: clip;
+}
+
+/* 商品一覧テーブル：標準 */
+.menu-table {
+  width: calc(100% - 32px);
+  max-width: 100%;
+  margin: 24px auto;
+  border-collapse: collapse;
+}
+
+.menu-table th,
+.menu-table td {
+  overflow-wrap: anywhere;
+  vertical-align: middle;
+}
+
+/* 商品登録・編集フォーム */
+.product-form,
+.product-new-container {
+  width: calc(100% - 32px);
+  max-width: 1000px;
+  margin: 30px auto;
+}
+
+.form-columns,
+.product-new-form {
+  min-width: 0;
+}
+
+.form-left,
+.form-right,
+.new-form-item {
+  min-width: 0;
+}
+
+.product-form input,
+.product-form select,
+.product-form textarea,
+.product-new-container input,
+.product-new-container select,
+.product-new-container textarea {
+  max-width: 100%;
+  box-sizing: border-box;
+}
+
+/* タブレット：601〜1000px */
+@media screen and (min-width: 601px) and (max-width: 1000px) {
+  .menu-table {
+    width: calc(100% - 24px);
+    margin: 20px 12px;
+    font-size: 14px;
+  }
+
+  .menu-table th,
+  .menu-table td {
+    padding: 8px 5px;
+  }
+
+  .menu-table img,
+  .menu-table .table-image {
+    max-width: 60px;
+    height: auto;
+  }
+
+  .product-form,
+  .product-new-container {
+    width: calc(100% - 40px);
+    margin: 24px auto;
+  }
+}
+
+/* スマホ：600px以下 */
+@media screen and (max-width: 600px) {
+  /* ヘッダー */
+  .admin-header {
+    width: 100%;
+    height: auto;
+    min-height: 0;
+    padding: 16px 12px;
+  }
+
+  /* 商品一覧 */
+  .menu-table {
+    width: calc(100% - 20px);
+    margin: 16px 10px;
+    font-size: 12px;
+  }
+
+  .menu-table th,
+  .menu-table td {
+    padding: 6px 3px;
+  }
+
+  .menu-table img,
+  .menu-table .table-image,
+  .menu-table .no-image-small {
+    max-width: 44px;
+    height: auto;
+  }
+
+  /* フォームを縦一列に */
+  .product-form,
+  .product-new-container {
+    width: calc(100% - 28px);
+    margin: 24px auto;
+  }
+
+  .form-columns,
+  .product-new-form {
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+  }
+
+  .form-left,
+  .form-right,
+  .new-form-item {
+    width: 100%;
+  }
+
+  .product-form input,
+  .product-form select,
+  .product-form textarea,
+  .product-new-container input,
+  .product-new-container select,
+  .product-new-container textarea {
+    width: 100%;
+    font-size: 16px;
+  }
+
+  /* 操作ボタン */
+  .form-submit,
+  .new-submit {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 10px;
+  }
+
+  .form-submit button,
+  .new-submit button,
+  .form-submit input[type="submit"],
+  .new-submit input[type="submit"] {
+    max-width: 100%;
+  }
+}
+
+/* TOPヘッダー：PCではロゴを元のサイズに戻す */
+@media screen and (min-width: 601px) {
+  body:has(.top-header) .logo {
+    width: 140px;
+    height: 140px;
+  }
+}
+
+/* TOPヘッダー：スマホではロゴを小さくする */
+@media screen and (max-width: 600px) {
+  body:has(.top-header) .logo {
+    width: 55px;
+    height: 55px;
+  }
+}
+/* メニュー画面のPC用ヘッダー */
+@media screen and (min-width: 601px) {
+  .menu-header .logo {
+    width: 140px;
+    height: 140px;
+    max-width: none;
+    object-fit: contain;
+  }
+}
+
+/* メニュー画面のスマホ用ヘッダー */
+@media screen and (max-width: 600px) {
+  .menu-header .logo {
+    width: 55px;
+    height: 55px;
+  }
+}
+/* パソコン用：元のサイズを維持 */
+@media screen and (min-width: 601px) {
+  .menu-header .header-title {
+    font-size: 80px;
+  }
+
+  .menu-header .logo {
+    width: 140px;
+    height: 140px;
+    max-width: none;
+    object-fit: contain;
+  }
+}
+
+/* スマホ用：小さく調整 */
+@media screen and (max-width: 600px) {
+  .menu-header {
+    height: 90px;
+  }
+
+  .menu-header .header-title {
+    font-size: clamp(24px, 6vw, 36px);
+  }
+
+  .menu-header .logo {
+    width: 55px;
+    height: 55px;
+  }
+}
+/* パソコン：トップの元のサイズを維持 */
+@media screen and (min-width: 601px) {
+  .top-header {
+    height: 150px;
+  }
+
+  .top-header .logo {
+    width: 140px;
+    height: 140px;
+    max-width: none;
+    object-fit: contain;
+  }
+
+  .top-header .header-title {
+    font-size: 80px;
+  }
+}
+
+/* スマホ：トップのヘッダーを調整 */
+@media screen and (max-width: 600px) {
+  .top-header {
+    height: 90px;
+  }
+
+  .top-header .logo {
+    width: 55px;
+    height: 55px;
+  }
+
+  .top-header .header-title {
+    font-size: clamp(24px, 6vw, 36px);
+  }
+}
+/* 紹介文内の段落の余白 */
+.show-description p {
+  margin: 0 0 8px;
+}
+/* 商品情報全体 */
+.show-info {
+  flex: 1;
+  min-width: 0;
+}
+
+/* 商品名と価格を横並びにする */
+.show-title-price {
+  display: flex;
+  align-items: flex-start;
+  gap: 28px;
+  flex-wrap: wrap;
+}
+
+/* 商品名 */
+.show-title-price h1 {
+  flex: 0 1 auto;
+  min-width: 0;
+  font-size: 40px;
+  line-height: 1.4;
+  overflow-wrap: anywhere;
+  margin: 0;
+}
+
+/* 通常価格：途中で改行させない */
+.show-title-price .show-price {
+  flex: 0 0 auto;
+  white-space: nowrap;
+  font-size: 30px;
+  line-height: 1.5;
+  margin: 10px 0 0;
+}
+
+/* 紹介文 */
+.show-description {
+  margin-top: 36px;
+  font-size: 24px;
+  line-height: 1.6;
+  overflow-wrap: anywhere;
+}
+
+/* 紹介文内の段落の余白 */
+.show-description p {
+  margin: 0 0 8px;
+}

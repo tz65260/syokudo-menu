@@ -1,0 +1,39 @@
+<tr id="<%= dom_id(product) %>" data-id="<%= product.id %>">
+
+  <!-- 並び替え用 -->
+  <td class="drag-handle">
+    ☰
+  </td>
+
+  <td><%= product.name %></td>
+
+  <td>
+  <% if product.price.present? %>
+    <%= product.price %>円
+  <% end %>
+</td>
+
+  <td>
+    <% if product.image.attached? %>
+      <%= image_tag product.image, class: "table-image" %>
+    <% else %>
+      <div class="no-image-small">
+        No Image
+      </div>
+    <% end %>
+  </td>
+
+  <td>
+    <%= form_with model: product do |f| %>
+      <label class="switch">
+        <%= f.check_box :visible, onchange: "this.form.submit();" %>
+        <span class="slider"></span>
+      </label>
+    <% end %>
+  </td>
+
+  <td>
+    <%= link_to "編集", edit_product_path(product), class: "edit-btn" %>
+  </td>
+
+</tr>

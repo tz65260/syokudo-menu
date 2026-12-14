@@ -1,0 +1,14 @@
+<div class="admin-header">
+  <%= link_to root_path do %>
+    <%= image_tag "logo2.png", class: "admin-logo" %>
+  <% end %>
+
+  <h1>管理者</h1>
+
+  <% if admin_signed_in? %>
+    <%= button_to "ログアウト",
+          destroy_admin_session_path,
+          method: :delete,
+          class: "logout-btn" %>
+  <% end %>
+</div>

@@ -1,0 +1,42 @@
+<%= form_with model: @product do |f| %>
+
+  <div>
+    <%= f.label :name, "商品名" %>
+    <%= f.text_field :name %>
+  </div>
+
+  <div>
+    <%= f.label :price, "価格" %>
+    <%= f.number_field :price %>
+  </div>
+
+  <div>
+    <%= f.label :category, "カテゴリ" %>
+    <%= f.select :category, ["パン", "ごはん", "麺","その他"] %>
+  </div>
+
+  <div>
+    <%= f.label :image, "商品画像" %>
+    <%= f.file_field :image %>
+  </div>
+
+  <div>
+    <%= f.label :description, "商品説明" %>
+    <%= f.text_area :description %>
+  </div>
+
+<div>
+  <%= f.label :visible, "表示する" %>
+  <%= f.check_box :visible %>
+</div>
+
+<!-- 戻る -->
+      <%= link_to "戻る",
+            products_path,
+            class: "back-btn" %>
+              
+<div>
+  <%= f.submit "登録" %>
+</div>
+
+<% end %>
